@@ -7,7 +7,7 @@ Der Vokabeltrainer für die Bash-Shell, GTK GUI und für das Web (WebVoc und CGI
 Leistungsmerkmale von Voc **1.3.6**:
 
 - Vokabeldatei öffnen über das Menü, wenn keine Vokabeldatei als Argument übergeben wurde
-- Vokabeldatei öffnen über ein an das Kommando voc angehängtes Argument: ./voc Vokabeldatei
+- Vokabeldatei öffnen über ein an das Kommando **voc** angehängtes Argument: **./voc Vokabeldatei**
 - Vokabeldateien anlegen
 - Vokabeln suchen
 - Vokabeln hinzufügen
@@ -26,7 +26,7 @@ Leistungsmerkmale von Voc **1.3.6**:
 - Über eine Audioverwaltung, können Audiofiles einfach verwaltet und abgespielt werden
 - Vokabelvorschau: Nacheinander werden alle Vokabeln inkl. Übersetzungen angezeigt
 - Wörter/Sätze aus anderen Vokabeldateien können in die aktuell geöffnete Vokabeldatei importiert werden
-- Mit Voc erstellte Vokabeldateien werden mit der Dateiendung vvf (v = voc, v = vocabulary, f = file) abgespeichert
+- Mit Voc erstellte Vokabeldateien werden mit der Dateiendung vvf (**v** = voc, **v** = vocabulary, **f** = file) abgespeichert
 
 Beispiel für eine Datendatei (Vokabeldatei):
 
