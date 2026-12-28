@@ -32,6 +32,7 @@ Beispiel für eine Datendatei (Vokabeldatei):
 
 en-de1.vvf:
 
+```
 Englisch;Englisch2;Deutsch;Deutsch2
 streetcar;tram;Strassenbahn;Trambahn
 tube;subway;U-Bahn;
@@ -40,6 +41,7 @@ who; ;wer;
 where; ;wo;
 notebook;laptop;Notebook;Laptop
 flat;apartment;Wohnung;
+```
 
 Das Paket **voc-shellquiz-1_3_6-bash.tar.gz** enthält zusätzlich:
 
